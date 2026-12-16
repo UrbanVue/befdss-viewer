@@ -1,0 +1,21 @@
+[general]
+name=BEFDSS Viewer & Controle
+qgisMinimumVersion=3.34
+description=Puts a BEFDSS sewer inspection file (DP and S) on the map and shows what is missing from the delivery.
+description[nl]=Zet een BEFDSS-bestand van een rioolinspectie (DP en S) op de kaart en laat zien wat er aan de levering ontbreekt.
+about=Open a BEFDSS file (02_01 or 01_01), the Belgian exchange format for sewer inspections, with a pipe inspection (DP) or a zoom inspection from the manhole (S): pipes, manholes and observations appear on the map in Lambert 72 at once. Click an observation to see its code, its photo and video; with VLC the video starts at the observation. The check panel lists what is missing or wrong, such as photos and videos that were not delivered, pipes without a location, short inspections and unknown codes; double-click a row to zoom to the pipe. A pipe without coordinates can be looked up in the Rioolinventaris Vlaanderen (VMM): only the street and the town are sent, and only if you say yes. Free and no account needed; your files stay on your own computer. Short code descriptions come from the GWSW of Stichting RIONED. The interface and the manual (in the plugin menu) are in Dutch. Made by UrbanVue. This plugin is not a product of OCW/BRRC or the VMM.
+about[nl]=Open een BEFDSS-bestand (02_01 of 01_01) met een leidinginspectie (DP) of een zoominspectie vanuit de put (S): leidingen, putten en waarnemingen staan meteen op de kaart, in Lambert 72. Zet Waarneming bekijken aan en klik op een punt voor de code, de foto en de film; met VLC start de film bij de waarneming. Het paneel Controle somt op wat ontbreekt of niet klopt, zoals foto's en films die niet zijn meegeleverd, leidingen zonder ligging, te korte inspecties en onbekende codes; dubbelklik op een regel en de kaart gaat naar die leiding. Een leiding zonder coördinaten zoekt de plugin op in de Rioolinventaris Vlaanderen (VMM): alleen straat en plaats worden verstuurd, en alleen als je daar ja op zegt. Gratis en zonder account; je bestanden blijven op je eigen computer. De korte omschrijving bij een code komt uit het GWSW van Stichting RIONED. De handleiding staat in het menu van de plugin. Gemaakt door UrbanVue. Deze plugin is geen product van OCW/BRRC of de VMM.
+version=0.1.0
+author=UrbanVue
+email=info@urbanvue.nl
+homepage=https://github.com/UrbanVue/befdss-viewer
+repository=https://github.com/UrbanVue/befdss-viewer
+tracker=https://github.com/UrbanVue/befdss-viewer/issues
+experimental=False
+qgisMaximumVersion=4.99
+category=Vector
+tags=befdss,riool,rioolinspectie,riolering,nbn en 13508-2,vlaanderen,belgium,sewer,inspection,urbanvue
+icon=icon.png
+changelog=
+    0.1.0
+    - Eerste versie.
