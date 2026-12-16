@@ -54,6 +54,9 @@ De stappen staan in hoofdstuk 2 van de handleiding.
 
 De handleiding gaat mee met de plugin: **Plug-ins > BEFDSS Viewer & Controle > Handleiding**, of
 `befdss_viewer/handleiding.pdf`. De bron staat in `docs/handleiding/`; alle voorbeelden daarin zijn verzonnen.
+Online staan de stappen met schermafdrukken in de blog
+[RibX in QGIS: openen, bekijken en controleren](https://urbanvue.nl/ribx-in-qgis/#befdss); de BEFDSS Viewer werkt
+op dezelfde manier, en de sectie *BEFDSS in QGIS* zegt wat er voor België anders is.
 
 ## Je bestanden
 
