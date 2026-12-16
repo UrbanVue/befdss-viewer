@@ -40,7 +40,8 @@ def test_metadata_complete():
     assert meta["version"] == "0.1.0"
     assert (meta["qgisMinimumVersion"], meta["qgisMaximumVersion"]) == ("3.34", "4.99")
     assert (meta["author"], meta["email"]) == ("UrbanVue", "info@urbanvue.nl")
-    assert (meta["homepage"], meta["repository"]) == (REPO, REPO)
+    assert meta["homepage"] == "https://urbanvue.nl/ribx-in-qgis/"
+    assert meta["repository"] == REPO
     assert meta["tracker"] == f"{REPO}/issues"
     assert not meta.getboolean("experimental")
     assert (PLUGIN / meta["icon"]).is_file()

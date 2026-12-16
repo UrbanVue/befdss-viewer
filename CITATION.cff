@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "BEFDSS Viewer & Controle"
+abstract: >-
+  QGIS plugin that puts a BEFDSS sewer inspection file (02_01 and 01_01, the
+  Belgian exchange format) on the map in Lambert 72 and shows what is missing
+  from the delivery.
+authors:
+  - given-names: Kambiz
+    family-names: Elmi Anaraki
+    orcid: "https://orcid.org/0009-0005-4927-9692"
+    affiliation: UrbanVue B.V.
+  - name: UrbanVue B.V.
+    website: "https://urbanvue.nl"
+repository-code: "https://github.com/UrbanVue/befdss-viewer"
+url: "https://urbanvue.nl/ribx-in-qgis/"
+license: MIT
+keywords:
+  - QGIS
+  - BEFDSS
+  - sewer inspection
+  - NBN EN 13508-2
+  - Lambert 72
+  - Flanders
