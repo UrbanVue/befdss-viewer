@@ -5,6 +5,7 @@
 ![BEFDSS 02_01 | 01_01](https://img.shields.io/badge/BEFDSS-02__01%20%7C%2001__01-1E293B)
 ![Lambert 72](https://img.shields.io/badge/stelsel-Lambert%2072-2E7D32)
 [![licentie MIT](https://img.shields.io/badge/licentie-MIT-FFBA08)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25302233.svg)](https://doi.org/10.5281/zenodo.25302233)
 
 QGIS plugin that puts a BEFDSS sewer inspection file (02_01 and 01_01, the Belgian exchange format) on the
 map in Lambert 72 and shows what is missing from the delivery. A pipe without coordinates can be looked up

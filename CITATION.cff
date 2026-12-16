@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
+doi: 10.5281/zenodo.25302233
 title: "BEFDSS Viewer & Controle"
 abstract: >-
   QGIS plugin that puts a BEFDSS sewer inspection file (02_01 and 01_01, the
